@@ -1,3 +1,8 @@
+[Support BlackKiteLabsHQ](https://donatr.ee/blackkitelabshq)
+
+<!-- GitHub badge -->
+[![Support BlackKiteLabsHQ](https://img.shields.io/badge/Donate-donatr.ee-6C5CE7?style=for-the-badge)](https://donatr.ee/blackkitelabshq)
+
 # BlackKite Labs
 
 **Independent software. Practical tools. Thoughtful engineering.**
@@ -5,6 +10,12 @@
 BlackKite Labs is an independent software lab building practical software, developer tools, AI-assisted applications, and original digital projects.
 
 We work across local-first utilities, AI infrastructure, workflow diagnostics, benchmarking, automation, educational applications, and creative technology. Our goal is to make useful software with clear behaviour, sensible defaults, and careful engineering.
+
+## How our projects are built
+
+BlackKite Labs projects are human-directed, AI-guided, and co-created through multi-platform development workflows. We use AI as an active collaborator for research, planning, design, implementation, testing, and refinement, with the tools selected to suit each project.
+
+Our primary AI development platforms and tools include **ChatGPT, Hermes Agent, Antigravity, OpenCode, and Claude CLI**. Not every project uses every platform. Project direction, review, integration, and release decisions remain under human oversight.
 
 ## What guides our work
 
@@ -37,4 +48,4 @@ Licences and reuse terms are defined separately by each project. Public availabi
 
 ---
 
-*Built independently. Shared openly where the project licence allows.*
+*Built independently. Human-directed and AI co-created. Shared openly where the project licence allows.*
